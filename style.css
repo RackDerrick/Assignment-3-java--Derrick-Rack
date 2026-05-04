@@ -1,0 +1,167 @@
+/* General body styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  background-color: #f4f4f4;
+  color: #222;
+}
+
+/* Sticky header */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #1a1a2e;
+  color: #fff;
+  padding: 12px 32px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+header h1 {
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+/* Navigation menu */
+nav {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+}
+
+nav a {
+  color: #e0e0e0;
+  text-decoration: none;
+  font-size: 0.95rem;
+  padding: 6px 14px;
+  border-radius: 4px;
+  border: 1px solid #e0e0e0;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+nav a:hover {
+  background-color: #0f3460;
+  color: #fff;
+  border-color: #fff;
+}
+
+/* Centered main content */
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 800px;
+  margin: 80px auto 40px auto;
+  padding: 32px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+main h2 {
+  margin-top: 24px;
+  margin-bottom: 8px;
+  color: #1a1a2e;
+  align-self: flex-start;
+}
+
+main p, main ul, main address {
+  align-self: flex-start;
+  width: 100%;
+}
+
+main ul {
+  padding-left: 20px;
+  margin-bottom: 12px;
+}
+
+main ul li {
+  margin-bottom: 6px;
+}
+
+main img {
+  margin-top: 16px;
+  border-radius: 6px;
+  width: 250px;
+  max-width: 100%;
+}
+
+main a {
+  color: #0f3460;
+}
+
+main a:hover {
+  text-decoration: underline;
+}
+
+address {
+  font-style: normal;
+  line-height: 1.8;
+}
+
+hr {
+  width: 100%;
+  border: none;
+  border-top: 1px solid #ddd;
+  margin: 16px 0;
+}
+
+/* Footer */
+footer {
+  background-color: #1a1a2e;
+  color: #e0e0e0;
+  text-align: center;
+  padding: 16px 32px;
+  font-size: 0.875rem;
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.4);
+}
+
+/* Theme toggle button */
+#theme-toggle {
+  margin-top: 0;
+  padding: 6px 14px;
+  background-color: transparent;
+  color: #e0e0e0;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: background-color 0.2s ease;
+}
+
+#theme-toggle:hover {
+  background-color: #0f3460;
+}
+
+/* Dark mode overrides */
+body.dark {
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+body.dark main {
+  background-color: #1e1e1e;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+body.dark main h2 {
+  color: #90caf9;
+}
+
+body.dark main a {
+  color: #90caf9;
+}
